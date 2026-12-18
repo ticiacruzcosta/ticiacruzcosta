@@ -14,11 +14,14 @@
 
 </div>
 
+
+
 ## Sobre mim
 
-Sou a Letícia, estudante de Engenharia da Computação (7º período) e estagiária de TI em Porto Velho. Gosto de transformar dados em soluções claras e simples de usar, unindo análise de dados, IA aplicada e UX/UI.
+Sou estudante do 9º período de Engenharia da Computação e venho de TI e infraestrutura, onde aprendi a enxergar gargalos e a deixar processos mais simples e eficientes. Gosto de usar tecnologia para resolver problemas reais, do jeito mais prático possível.
 
-Redesenhei um portal de governo pensando em acessibilidade, construí um triador de chamadas com LLM e contribuí com a interface de um projeto open source. Estou aberta a oportunidades de estágio e emprego.
+Hoje direciono meus estudos para análise de dados, IA aplicada e UI/UX. Redesenhei um portal de governo pensando em acessibilidade, construí um triador de chamadas com LLM e um planejador de viagens com Gemini. Estou aberta a oportunidades de estágio e emprego.
+
 
 
 ### ✦ Projetos em destaque
@@ -39,6 +42,7 @@ Redesenhei um portal de governo pensando em acessibilidade, construí um triador
     </td>
   </tr>
 </table>
+
 
 
 ### ✦ Contato
