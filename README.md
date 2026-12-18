@@ -14,36 +14,31 @@
 
 </div>
 
-
-
 ## Sobre mim
 
 Sou estudante do 9º período de Engenharia da Computação e venho de TI e infraestrutura, onde aprendi a enxergar gargalos e a deixar processos mais simples e eficientes. Gosto de usar tecnologia para resolver problemas reais, do jeito mais prático possível.
 
 Hoje direciono meus estudos para análise de dados, IA aplicada e UI/UX. Redesenhei um portal de governo pensando em acessibilidade, construí um triador de chamadas com LLM e um planejador de viagens com Gemini. Estou aberta a oportunidades de estágio e emprego.
 
-
+✦ **agora:** estudando [escreva aqui] · construindo [escreva aqui]
 
 ### ✦ Projetos em destaque
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ticiacruzcosta/triagem-inteligente"><img src="assets/triagem-inteligente.png" alt="Print do triagem-inteligente" width="100%"></a>
-      <br><br>
+      <br>
       <a href="https://github.com/ticiacruzcosta/triagem-inteligente"><b>triagem-inteligente</b></a>
       <p align="justify">Classificação automática de chamadas, análise de sentimento e priorização por SLA/urgência, com respostas contextualizadas e suporte a múltiplos LLMs.</p>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ticiacruzcosta/planejador-viagem"><img src="assets/planejador-viagem.png" alt="Print do planejador de viagem" width="100%"></a>
+      <a href="https://github.com/ticiacruzcosta/planejador-viagem"><img src="https://github.com/user-attachments/assets/6befe05d-5c65-4a87-8f9c-f90711c8e885" alt="Print do planejador de viagem" width="100%"></a>
       <br><br>
       <a href="https://github.com/ticiacruzcosta/planejador-viagem"><b>planejador-viagem</b></a>
       <p align="justify">Gerador de roteiros dia a dia com painel de orçamento, usando Google Gemini (saída estruturada) e validação determinística no servidor.</p>
     </td>
   </tr>
 </table>
-
-
 
 ### ✦ Contato
 
