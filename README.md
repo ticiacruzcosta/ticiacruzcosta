@@ -20,40 +20,26 @@ Sou a Letícia, estudante de Engenharia da Computação (7º período) e estagi�
 
 Redesenhei um portal de governo pensando em acessibilidade, construí um triador de chamadas com LLM e contribuí com a interface de um projeto open source. Estou aberta a oportunidades de estágio e emprego.
 
-✦ **agora:** estudando [escreva aqui] · construindo [escreva aqui]
 
 ### ✦ Projetos em destaque
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ticacruzcosta/triagem-inteligente"><img src="assets/triagem-inteligente.png" alt="Print do triagem-inteligente" width="100%"></a>
+      <a href="https://github.com/ticiacruzcosta/triagem-inteligente"><img src="assets/triagem-inteligente.png" alt="Print do triagem-inteligente" width="100%"></a>
       <br><br>
-      <a href="https://github.com/ticacruzcosta/triagem-inteligente"><b>triagem-inteligente</b></a>
+      <a href="https://github.com/ticiacruzcosta/triagem-inteligente"><b>triagem-inteligente</b></a>
       <p align="justify">Classificação automática de chamadas, análise de sentimento e priorização por SLA/urgência, com respostas contextualizadas e suporte a múltiplos LLMs.</p>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ticacruzcosta/redesign_portal_rondonia"><img src="assets/redesign-portal.png" alt="Print do redesign do portal" width="100%"></a>
+      <a href="https://github.com/ticiacruzcosta/planejador-viagem"><img src="assets/planejador-viagem.png" alt="Print do planejador de viagem" width="100%"></a>
       <br><br>
-      <a href="https://github.com/ticacruzcosta/redesign_portal_rondonia"><b>redesign_portal_rondônia</b></a>
-      <p align="justify">Redesenho conceitual do portal do Governo de Rondônia com foco em UX/UI e acessibilidade (WCAG), em HTML, CSS e JavaScript puros. Projeto de portfólio, sem vínculo oficial.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ticacruzcosta/ILoveFMTLY"><img src="assets/ilovefmtly.png" alt="Print do ILoveFMTLY" width="100%"></a>
-      <br><br>
-      <a href="https://github.com/ticacruzcosta/ILoveFMTLY"><b>ILoveFMTLY</b></a>
-      <p align="justify">Contribuição focada no design de interface e na experiência do usuário, tornando a manipulação offline de PDFs mais intuitiva e acessível.</p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ticacruzcosta/Planejar-viagem"><img src="assets/planejar-viagem.png" alt="Print do Planejar-viagem" width="100%"></a>
-      <br><br>
-      <a href="https://github.com/ticacruzcosta/Planejar-viagem"><b>Planejar-viagem</b></a>
+      <a href="https://github.com/ticiacruzcosta/planejador-viagem"><b>planejador-viagem</b></a>
       <p align="justify">Gerador de roteiros dia a dia com painel de orçamento, usando Google Gemini (saída estruturada) e validação determinística no servidor.</p>
     </td>
   </tr>
 </table>
+
 
 ### ✦ Contato
 
