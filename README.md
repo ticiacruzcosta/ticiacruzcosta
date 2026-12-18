@@ -20,7 +20,6 @@ Sou estudante do 9º período de Engenharia da Computação e venho de TI e infr
 
 Hoje direciono meus estudos para análise de dados, IA aplicada e UI/UX. Redesenhei um portal de governo pensando em acessibilidade, construí um triador de chamadas com LLM e um planejador de viagens com Gemini. Estou aberta a oportunidades de estágio e emprego.
 
-✦ **agora:** estudando [escreva aqui] · construindo [escreva aqui]
 
 ### ✦ Projetos em destaque
 
