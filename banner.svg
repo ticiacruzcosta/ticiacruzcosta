@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Letícia Cruz Costa, Dados, IA Aplicada, UX/UI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#150d26"/>
+      <stop offset="0.6" stop-color="#3b2670"/>
+      <stop offset="1" stop-color="#9a7ad8"/>
+    </linearGradient>
+    <path id="star" d="M0,-10 C1,-3 3,-1 10,0 C3,1 1,3 0,10 C-1,3 -3,1 -10,0 C-3,-1 -1,-3 0,-10 Z"/>
+  </defs>
+
+  <rect width="1200" height="260" rx="12" fill="url(#bg)"/>
+
+  <!-- ondas -->
+  <path d="M0,215 C200,190 400,245 650,228 C900,210 1050,180 1200,200 L1200,260 L0,260 Z" fill="#0d1117" opacity="0.5"/>
+  <path d="M0,232 C250,215 450,250 700,240 C950,228 1080,210 1200,222 L1200,260 L0,260 Z" fill="#C8A2FF" opacity="0.25"/>
+
+  <!-- estrelas -->
+  <g fill="#E6D9FF">
+    <use href="#star" transform="translate(180,55) scale(0.8)" opacity="0.6"/>
+    <use href="#star" transform="translate(1030,60) scale(1.3)" opacity="0.9"/>
+    <use href="#star" transform="translate(1110,130) scale(0.7)" opacity="0.7"/>
+    <use href="#star" transform="translate(120,150) scale(0.55)" opacity="0.5"/>
+  </g>
+
+  <!-- texto -->
+  <text x="600" y="108" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="2" fill="#F3ECFF">LETÍCIA CRUZ COSTA</text>
+  <text x="600" y="152" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#E6D9FF">Dados | IA Aplicada | UX/UI | Python | SQL</text>
+</svg>
